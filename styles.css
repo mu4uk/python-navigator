@@ -474,7 +474,9 @@
     margin-left: 4px; padding: 2px 7px; border-radius: 5px;
     background: #1d1d1d; border: 1px solid #2b2b2b;
     color: var(--yellow); font-family: var(--mono); font-size: .74rem;
+    transition: border-color .18s, color .18s;
   }
+  .site-footer a.footer-nick:hover { color: var(--white); border-color: #4b5a66; }
   .footer-note { color: #8a8a8a; }
 
   /* Lesson view */
