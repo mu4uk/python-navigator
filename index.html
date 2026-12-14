@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Практическое руководство по основам Python: короткие уроки, примеры кода, тренажёр и запуск Python прямо в браузере.">
+  <meta name="author" content="Михаил Белолюбский (Mu4uk)">
+  <title>Python Навигатор — практическое руководство</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data-1.js"></script>
+  <script defer src="data-2.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">К содержанию</a>
+  <div class="announcement">Практическое руководство по Python <span aria-hidden="true">·</span> <a href="#sandbox">Python работает прямо в браузере</a></div>
+
+  <header class="site-header wrap">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <rect width="24" height="24" rx="6" fill="#4b8bbe"></rect>
+          <path d="M24 24H13L24 13Z" fill="#ffd43b"></path>
+          <path d="M6.2 8.2 10 12l-3.8 3.8" fill="none" stroke="#fafafa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M12.4 16.2h5.2" fill="none" stroke="#0a0a0a" stroke-width="1.9" stroke-linecap="round"></path>
+        </svg>
+      </span>
+      <span>PY<span class="brand-muted"> Навигатор</span></span>
+    </a>
+    <nav class="primary-nav" aria-label="Разделы сайта">
+      <a href="#program">Материалы</a>
+      <a href="#sandbox">Песочница</a>
+      <a href="#practice">Практика</a>
+      <a href="#questions">Вопросы</a>
+    </nav>
+    <div class="header-actions">
+      <a class="button button-small" href="#/lesson/install-python">Начать</a>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div id="landing">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow hero-tag"><span aria-hidden="true"></span> PYTHON 3 <b>·</b> УЧЕБНЫЙ НАВИГАТОР</p>
+          <h1 id="hero-title">Практическое руководство<br>по Python</h1>
+          <p class="hero-intro">Короткие материалы для самостоятельного изучения Python с нуля: читайте, запускайте код и закрепляйте на практике.</p>
+          <div class="hero-actions">
+            <a class="button" href="#/lesson/install-python">Первый материал</a>
+            <a class="button button-secondary" href="#program">Все материалы</a>
+          </div>
+          <p class="hero-note">С нуля <span>·</span> Без установки <span>·</span> В своём темпе</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-aura"></div>
+          <div class="hero-grid"></div>
+          <div class="code-window">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-title">hello.py</span>
+              <span class="win-lang">Python 3</span>
+            </div>
+            <div class="hero-code">
+              <div class="h-line"><span class="c"># Первая программа</span></div>
+              <div class="h-line"><span class="v">user</span> = <span class="s">"Мир"</span></div>
+              <div class="h-line"><span class="k">for</span> i <span class="k">in</span> <span class="f">range</span>(<span class="n">3</span>):</div>
+              <div class="h-line h-indent"><span class="f">print</span>(<span class="s">f"Привет, {user}!"</span>)</div>
+              <div class="h-line">&nbsp;</div>
+              <div class="h-line"><span class="c"># список и генератор</span></div>
+              <div class="h-line"><span class="v">squares</span> = [n ** <span class="n">2</span> <span class="k">for</span> n <span class="k">in</span> <span class="f">range</span>(<span class="n">1</span>, <span class="n">4</span>)]</div>
+              <div class="h-line"><span class="f">print</span>(squares)</div>
+            </div>
+            <div class="hero-out">
+              <div><span class="h-prompt">›</span> Привет, Мир!</div>
+              <div class="h-muted">… ещё 2 раза</div>
+              <div><span class="h-prompt">›</span> [1, 4, 9]<span class="h-caret"></span></div>
+            </div>
+          </div>
+          <div class="hero-chip chip-a">
+            <span class="chip-code">&gt;&gt;&gt; 2 ** 10</span>
+            <strong>1024</strong>
+          </div>
+          <div class="hero-chip chip-b">
+            <span class="chip-ok">✓</span> 28 материалов
+          </div>
+          <div class="hero-chip chip-c">
+            <span class="chip-code">len("Python")</span>
+            <strong>6</strong>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap stats" aria-label="Содержимое курса">
+        <div><strong id="stat-modules">8</strong><span>модулей</span></div>
+        <div><strong id="stat-lessons">28</strong><span>практических материалов</span></div>
+        <div><strong id="stat-progress">0%</strong><span>пройдено в этом браузере</span></div>
+        <div><strong>Python 3</strong><span>от синтаксиса до проекта</span></div>
+      </div>
+
+      <section class="wrap section" id="program" aria-labelledby="program-title">
+        <div class="section-heading">
+          <h2 id="program-title">Материалы для самостоятельного изучения</h2>
+          <p>Выберите тему, прочитайте урок и повторите примеры. Отметка «Прочитано» сохраняется в этом браузере.</p>
+        </div>
+        <div class="program-tools">
+          <label class="search-field" for="lesson-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="lesson-search" type="search" placeholder="Найти тему: циклы, строки, словари…" autocomplete="off">
+          </label>
+          <div class="progress-summary">
+            <span id="progress-label">Прочитано 0 из 28</span>
+            <div class="progress-track" aria-hidden="true"><i id="progress-bar"></i></div>
+          </div>
+        </div>
+        <div id="program-modules" class="module-list"></div>
+        <p id="search-empty" class="search-empty" hidden>Ничего не нашлось. Попробуйте другое слово или откройте все материалы.</p>
+      </section>
+
+      <section class="wrap section" id="inside" aria-labelledby="inside-title">
+        <div class="section-heading">
+          <p class="eyebrow">РАБОЧАЯ СРЕДА</p>
+          <h2 id="inside-title">Внутри интерпретатора</h2>
+          <p>Три взгляда на Python: интерактивный режим, обычный скрипт и разбор ошибки. Переключите вкладки внизу окна.</p>
+        </div>
+        <div class="demo-frame">
+          <div class="demo-topbar">
+            <span class="demo-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span id="demo-window">python — интерактивный режим</span>
+            <span class="demo-host">Python 3</span>
+          </div>
+          <div id="demo-content" class="demo-content" aria-live="polite"></div>
+          <div id="demo-tabs" class="demo-tabs" role="tablist" aria-label="Примеры работы интерпретатора">
+            <button type="button" role="tab" aria-selected="true" data-demo="repl">REPL</button>
+            <button type="button" role="tab" aria-selected="false" data-demo="script">Скрипт</button>
+            <button type="button" role="tab" aria-selected="false" data-demo="error">Ошибка</button>
+          </div>
+        </div>
+        <div class="demo-caption">
+          <p class="figure-note" id="demo-note"></p>
+          <a class="button button-secondary button-small" href="#sandbox">Открыть песочницу</a>
+        </div>
+      </section>
+
+      <section class="wrap section" id="sandbox" aria-labelledby="sandbox-title">
+        <div class="section-heading">
+          <p class="eyebrow">ПРАКТИКА В БРАУЗЕРЕ</p>
+          <h2 id="sandbox-title">Запустите Python прямо здесь</h2>
+          <p>Настоящий интерпретатор Python через Pyodide. Первый запуск загружает окружение (около 10 МБ), дальше код выполняется локально.</p>
+        </div>
+        <div class="sandbox">
+          <div class="sandbox-editor">
+            <div class="sandbox-bar">
+              <label for="example-select">Пример</label>
+              <select id="example-select">
+                <option value="hello">Привет, мир</option>
+                <option value="strings">Переменные и строки</option>
+                <option value="loops">Циклы и списки</option>
+                <option value="dict">Словарь</option>
+                <option value="functions">Функции</option>
+                <option value="errors">Ошибки</option>
+              </select>
+              <button class="text-button" id="sandbox-reset" type="button">Сбросить</button>
+            </div>
+            <textarea id="code-input" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Код на Python">print("Привет, Python!")
+
+name = "Мир"
+for _ in range(3):
+    print(f"Привет, {name}!")
+
+squares = [n ** 2 for n in range(1, 4)]
+print(squares)</textarea>
+            <div class="sandbox-runbar">
+              <span class="sandbox-hint"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> — запустить</span>
+              <button class="button button-small" id="run-code" type="button">Запустить ▸</button>
+            </div>
+          </div>
+          <div class="sandbox-output">
+            <div class="output-bar">
+              <span>Вывод</span>
+              <span class="run-status" id="run-status"><i></i> Не запускалось</span>
+            </div>
+            <pre id="code-output" class="code-output" aria-live="polite"><span class="out-muted">Здесь появится результат выполнения кода.</span></pre>
+            <div class="output-note">Песочница работает офлайн после первой загрузки. Не запускайте бесконечные циклы.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="practice" aria-labelledby="practice-title">
+        <div class="section-heading">
+          <p class="eyebrow">ТРЕНАЖЁР</p>
+          <h2 id="practice-title">Проверьте себя</h2>
+          <p>Пять случайных вопросов по основам. После каждого ответа — короткое объяснение.</p>
+        </div>
+        <div class="quiz" id="quiz">
+          <div class="quiz-head">
+            <span id="quiz-counter">Вопрос 1 из 5</span>
+            <span id="quiz-score">Верно: 0</span>
+          </div>
+          <div class="quiz-progress" aria-hidden="true"><i id="quiz-progress-bar"></i></div>
+          <div id="quiz-body"></div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="questions" aria-labelledby="questions-title">
+        <div class="section-heading">
+          <p class="eyebrow">КОРОТКО О ГЛАВНОМ</p>
+          <h2 id="questions-title">Вопросы и ответы</h2>
+          <p>То, что чаще всего спрашивают перед стартом.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Нужно ли устанавливать Python?</summary>
+            <p>Для чтения материалов и песочницы — нет: Python выполняется в браузере. Для своих программ установите Python с <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a> и редактор, например VS Code. На Windows при установке отметьте «Add Python to PATH».</p>
+          </details>
+          <details>
+            <summary>Сколько времени займёт база?</summary>
+            <p>Восемь модулей рассчитаны примерно на 8–10 часов вместе с практикой. Если заниматься по 30 минут в день, база займёт около двух-трёх недель. Главное — запускать примеры и менять их самостоятельно.</p>
+          </details>
+          <details>
+            <summary>Что делать, если код выдаёт ошибку?</summary>
+            <p>Прочитайте последнюю строку сообщения: там указан тип ошибки, а выше — файл и номер строки. Почти всегда проблема в опечатке, отступах или неверном типе данных. Сравните свой код с примером и запустите его по частям.</p>
+          </details>
+          <details>
+            <summary>Нужна ли математика?</summary>
+            <p>На старте достаточно арифметики и логики. Программирование — это умение разбивать задачу на шаги и проверять результат, а не скорость счёта. Сложная математика понадобится только в узких областях.</p>
+          </details>
+          <details>
+            <summary>Python 2 или Python 3?</summary>
+            <p>Только Python 3. Второй версии официально больше нет, и современные библиотеки её не поддерживают. Все примеры на сайте написаны для Python 3.10+.</p>
+          </details>
+          <details>
+            <summary>Как закрепить знания?</summary>
+            <p>После каждого модуля придумайте маленькую программу: калькулятор, список покупок, викторину. Ошибки — нормальная часть процесса. Возвращайтесь к урокам, когда забыли синтаксис, и постепенно увеличивайте сложность проектов.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="wrap section end-section">
+        <div class="end-cta">
+          <div>
+            <h2>Запустите первую программу</h2>
+            <p>Понадобится только браузер. Установку Python можно отложить до второго урока.</p>
+          </div>
+          <a class="button" href="#/lesson/install-python">Первый материал</a>
+        </div>
+      </section>
+    </div>
+
+    <section id="learn" class="lesson-view wrap" hidden aria-label="Материал руководства">
+      <aside class="lesson-sidebar" aria-label="Список материалов">
+        <button class="lesson-menu-toggle" type="button" aria-expanded="false" aria-controls="lesson-menu">
+          Уроки курса <i class="chevron" aria-hidden="true"></i>
+        </button>
+        <div id="lesson-menu">
+          <a class="text-link back-link" href="#program">← К материалам</a>
+          <nav id="lesson-navigation" aria-label="Навигация по материалам"></nav>
+        </div>
+      </aside>
+      <article id="lesson-article" class="lesson-article" tabindex="-1"></article>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false">
+          <rect width="24" height="24" rx="6" fill="#4b8bbe"></rect>
+          <path d="M24 24H13L24 13Z" fill="#ffd43b"></path>
+          <path d="M6.2 8.2 10 12l-3.8 3.8" fill="none" stroke="#fafafa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M12.4 16.2h5.2" fill="none" stroke="#0a0a0a" stroke-width="1.9" stroke-linecap="round"></path>
+        </svg>
+      </span>
+      <span>PY<span class="brand-muted"> Навигатор</span></span>
+    </a>
+    <span>Материалы для самостоятельного изучения</span>
+    <a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener">Документация Python</a>
+    <span class="footer-author">© 2026 Михаил Белолюбский <span class="footer-nick">@Mu4uk</span></span>
+    <span class="footer-note">Прогресс хранится в браузере</span>
+  </footer>
+
+  <noscript><p class="wrap">Для открытия материалов и песочницы включите JavaScript в браузере.</p></noscript>
+</body>
+</html>
